@@ -1,0 +1,15 @@
+<UserControl x:Class="DTportal.Views.MapaView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+             Background="{StaticResource WindowBg}"
+             FontFamily="{StaticResource UiFont}">
+    <Grid>
+        <wv2:WebView2 x:Name="web"/>
+        <TextBlock x:Name="lblFallback" Visibility="Collapsed"
+                   Text="Mapa nije dostupna (WebView2 runtime nije instaliran ili nema interneta)."
+                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                   Foreground="{StaticResource TextMuted}" FontSize="14"
+                   TextWrapping="Wrap" MaxWidth="400" TextAlignment="Center"/>
+    </Grid>
+</UserControl>
